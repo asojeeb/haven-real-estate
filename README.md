@@ -1,16 +1,16 @@
-# Availability Check
+# HAVEN. — Real Estate Website
 
-A simple and fast web tool to check availability instantly.
-Built with HTML, CSS, and JavaScript — no framework needed.
+Find a place you'll call home.
+A modern real estate website to discover beautiful homes, apartments and properties.
 
-Live Demo: https://asojeeb.github.io/availability-check/
+Live Demo: https://asojeeb.github.io/haven-real-estate/
 
 ## Features
 
-- Clean and responsive user interface
-- Instant availability checking
+- Modern hero section with property search
+- Location, Property Type & Budget filter
+- Clean and responsive design
 - Works on mobile, tablet, and desktop
-- Lightweight — no dependencies
 - Easy to customize
 
 ## Tech Stack
@@ -18,5 +18,6 @@ Live Demo: https://asojeeb.github.io/availability-check/
 - HTML
 - CSS
 - JavaScript
+- Bootstrap 5
 
 ## Project Structure
